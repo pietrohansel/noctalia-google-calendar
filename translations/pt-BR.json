@@ -1,0 +1,152 @@
+{
+  "calendar": {
+    "all_day": "Dia inteiro",
+    "untitled": "Evento sem título",
+    "syncing": "Aguardando a sincronização do Google Calendar...",
+    "no_events": "Nenhum evento",
+    "today": "Hoje",
+    "open_event": "Abrir evento",
+    "prev_month": "Mês anterior",
+    "next_month": "Próximo mês",
+    "event_count": {
+      "one": "{n} evento neste mês",
+      "other": "{n} eventos neste mês"
+    }
+  },
+  "relative": {
+    "now": "agora",
+    "minutes": "em {n} min",
+    "hours": "em {n} h",
+    "hours_minutes": "em {n} h {m} min",
+    "days": "em {n} d"
+  },
+  "layout": {
+    "error": {
+      "title": "Erro no layout"
+    },
+    "open_settings": "Abrir ajustes"
+  },
+  "settings": {
+    "refresh_seconds": {
+      "label": "Intervalo de atualização",
+      "description": "Com que frequência o widget relê o calendário sincronizado, em segundos."
+    },
+    "week_start": {
+      "label": "Primeiro dia da semana",
+      "description": "Qual dia da semana inicia a grade do mês.",
+      "monday": "Segunda-feira",
+      "sunday": "Domingo",
+      "saturday": "Sábado"
+    },
+    "time_format": {
+      "label": "Formato de hora",
+      "description": "Estilo de relógio usado nos horários dos eventos.",
+      "system": "Sistema",
+      "24h": "24 horas",
+      "12h": "12 horas"
+    },
+    "date_format": {
+      "label": "Formato de data",
+      "description": "Padrão strftime para cabeçalhos de dia e datas. Vazio usa o formato do shell."
+    },
+    "max_events": {
+      "label": "Máximo de eventos",
+      "description": "Limite padrão das listas de agenda. Um nó do layout pode sobrescrever."
+    },
+    "days_ahead": {
+      "label": "Dias à frente",
+      "description": "Até quantos dias à frente buscar próximos eventos."
+    },
+    "include_calendars": {
+      "label": "Incluir calendários",
+      "description": "Mostrar apenas calendários cujo nome corresponda a uma destas entradas. Aceita curinga *. Vazio inclui todos."
+    },
+    "exclude_calendars": {
+      "label": "Excluir calendários",
+      "description": "Ocultar calendários cujo nome corresponda a uma destas entradas. Aceita curinga *."
+    },
+    "hide_past": {
+      "label": "Ocultar eventos passados",
+      "description": "Ocultar eventos que já terminaram."
+    },
+    "show_all_day": {
+      "label": "Mostrar eventos de dia inteiro",
+      "description": "Incluir eventos de dia inteiro nas agendas e no widget da barra."
+    },
+    "color_mode": {
+      "label": "Cores do layout",
+      "description": "Mantenha a paleta do tema ou escolha cores personalizadas para o layout.",
+      "theme": "Paleta do tema",
+      "custom": "Cores personalizadas"
+    },
+    "accent_color": {
+      "label": "Destaque",
+      "description": "Dia selecionado, marcador de hoje, pontos de evento e navegação."
+    },
+    "text_color": {
+      "label": "Texto",
+      "description": "Texto principal, como números dos dias e títulos."
+    },
+    "muted_color": {
+      "label": "Texto secundário",
+      "description": "Textos de apoio, dias de outro mês e metadados."
+    },
+    "border_color": {
+      "label": "Bordas",
+      "description": "Separadores, contornos e a borda do widget."
+    },
+    "card_color": {
+      "label": "Cartões",
+      "description": "Cartões de evento e superfícies internas."
+    },
+    "event_color": {
+      "label": "Eventos",
+      "description": "Cor de reserva para eventos sem cor de calendário."
+    },
+    "background_color": {
+      "label": "Fundo",
+      "description": "Superfície raiz atrás de todo o layout."
+    },
+    "layout_preset": {
+      "label": "Preset de layout",
+      "description": "Escolha um layout pronto, ou Personalizado para usar arquivo / JSON inline.",
+      "month": "Mês + dia selecionado",
+      "week": "Próximos 7 dias",
+      "agenda": "Agenda futura",
+      "minimal": "Mínimo (próximo evento)",
+      "custom": "Personalizado"
+    },
+    "layout_file": {
+      "label": "Arquivo de layout",
+      "description": "Caminho para um documento JSON de layout. Sobrescreve o preset. Caminhos relativos usam a pasta do plugin."
+    },
+    "layout_json": {
+      "label": "JSON de layout inline",
+      "description": "Documento JSON de layout digitado aqui. Sobrescreve o preset e o arquivo."
+    },
+    "bar_format": {
+      "label": "Formato do texto na barra",
+      "description": "Placeholders: {time}, {time_range}, {title}, {calendar}, {in}, {count}, {date}."
+    },
+    "bar_glyph": {
+      "label": "Ícone da barra",
+      "description": "Ícone exibido antes do texto na barra."
+    },
+    "bar_show_glyph": {
+      "label": "Mostrar ícone na barra",
+      "description": "Exibir o ícone de calendário na barra."
+    },
+    "bar_hide_when_empty": {
+      "label": "Ocultar quando vazio",
+      "description": "Ocultar o widget da barra quando não houver próximos eventos."
+    },
+    "bar_max_length": {
+      "label": "Comprimento máximo na barra",
+      "description": "Truncar o texto da barra neste número de caracteres."
+    },
+    "bar_tooltip_count": {
+      "label": "Eventos no tooltip",
+      "description": "Quantos próximos eventos listar no tooltip."
+    }
+  }
+}
