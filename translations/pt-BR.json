@@ -81,31 +81,31 @@
     },
     "accent_color": {
       "label": "Destaque",
-      "description": "Dia selecionado, marcador de hoje, pontos de evento e navegação."
+      "description": "Dia selecionado, marcador de hoje, pontos de evento e navegação. Hex (#rrggbb) ou papel da paleta; vazio mantém a cor do layout."
     },
     "text_color": {
       "label": "Texto",
-      "description": "Texto principal, como números dos dias e títulos."
+      "description": "Texto principal, como números dos dias e títulos. Hex (#rrggbb) ou papel da paleta; vazio mantém a cor do layout."
     },
     "muted_color": {
       "label": "Texto secundário",
-      "description": "Textos de apoio, dias de outro mês e metadados."
+      "description": "Textos de apoio, dias de outro mês e metadados. Hex (#rrggbb) ou papel da paleta; vazio mantém a cor do layout."
     },
     "border_color": {
       "label": "Bordas",
-      "description": "Separadores, contornos e a borda do widget."
+      "description": "Separadores, contornos e a borda do widget. Hex (#rrggbb) ou papel da paleta; vazio mantém a cor do layout."
     },
     "card_color": {
       "label": "Cartões",
-      "description": "Cartões de evento e superfícies internas."
+      "description": "Cartões de evento e superfícies internas. Hex (#rrggbb) ou papel da paleta; vazio mantém a cor do layout."
     },
     "event_color": {
       "label": "Eventos",
-      "description": "Cor de reserva para eventos sem cor de calendário."
+      "description": "Cor de reserva para eventos sem cor de calendário. Hex (#rrggbb) ou papel da paleta; vazio mantém a cor do layout."
     },
     "background_color": {
       "label": "Fundo",
-      "description": "Superfície raiz atrás de todo o layout."
+      "description": "Superfície raiz atrás de todo o layout. Hex (#rrggbb) ou papel da paleta; vazio mantém a cor do layout."
     },
     "layout_preset": {
       "label": "Preset de layout",
