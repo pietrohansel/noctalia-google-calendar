@@ -14,7 +14,7 @@ local DEFAULT_COLORS = {
 	muted = "on_surface_variant",
 	accent = "primary",
 	event = "primary",
-	border = "outline/0.25",
+	border = "outline_variant/0.25",
 	card = "surface_container/0.55",
 }
 
@@ -109,7 +109,7 @@ function M.colorByName(name, context)
 	elseif name == "muted" then
 		return "on_surface_variant"
 	elseif name == "border" then
-		return "outline/0.25"
+		return "outline_variant/0.25"
 	elseif name == "card" then
 		return "surface_container/0.55"
 	elseif name == "event" then

@@ -156,7 +156,7 @@ Exemplo mínimo:
   "gap": 10,
   "radius": 18,
   "fill": "surface_container/0.55",
-  "border": "outline/0.2",
+  "border": "outline_variant/0.2",
   "borderWidth": 1,
   "items": [
     { "type": "monthNav", "showToday": true, "showEventCount": true },

@@ -24,14 +24,14 @@ button to open the settings.
   "gap": 12,
   "radius": 18,
   "fill": "surface_container/0.55",
-  "border": "outline/0.2",
+  "border": "outline_variant/0.2",
   "borderWidth": 1,
   "colors": {
     "text": "on_surface",
     "muted": "on_surface_variant",
     "accent": "primary",
     "event": "primary",
-    "border": "outline/0.25",
+    "border": "outline_variant/0.25",
     "card": "surface_container/0.55"
   },
   "items": [

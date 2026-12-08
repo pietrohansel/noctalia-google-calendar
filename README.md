@@ -35,7 +35,7 @@ touches credentials: it only reads the merged, read-only view exposed by
 
 ## Requirements
 
-- Noctalia **v5.4.0 or newer** (`plugin_api = 42`, required for `height = "content"` panels and for `noctalia.calendarEvents()`)
+- Noctalia **v5.5.0 or newer** (`plugin_api = 43`, required for `height = "content"` panels and for `noctalia.calendarEvents()`)
 - A Google account connected in **Settings → Calendar → Accounts → Add account → Google**
 - An unlocked Secret Service (GNOME Keyring, KWallet, KeePassXC…) at login, because Noctalia keeps the Google refresh token there
 
@@ -225,7 +225,7 @@ Minimal example:
   "gap": 10,
   "radius": 18,
   "fill": "surface_container/0.55",
-  "border": "outline/0.2",
+  "border": "outline_variant/0.2",
   "borderWidth": 1,
   "items": [
     { "type": "monthNav", "showToday": true, "showEventCount": true },
